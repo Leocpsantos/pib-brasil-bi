@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PIB per capita dos estados brasileiros, 2002–2023</title>
+  <meta name="description" content="Painel com dados públicos do IBGE: PIB per capita real por estado e região, crescimento e desigualdade regional, 2002 a 2023.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="wrap top">
+    <p class="eyebrow">Dados públicos do IBGE · 2002–2023</p>
+    <h1>PIB per capita dos estados brasileiros</h1>
+    <p class="lede">Quanto cada estado produz por habitante, já descontada a inflação (IPCA, preços de 2023), e como a distância entre ricos e pobres mudou em 20 anos.</p>
+  </header>
+  <main class="wrap">
+    <section class="kpis four" id="kpis" aria-label="Indicadores"></section>
+    <section class="grid">
+      <figure class="card chart"><figcaption><h2>PIB per capita real por região</h2><p>R$ de 2023 por habitante</p></figcaption><div class="svgbox" id="c-regioes"></div><div class="legend" id="l-regioes"></div></figure>
+      <figure class="card chart"><figcaption><h2>Distância entre o estado mais rico e o mais pobre</h2><p>PIB per capita do maior dividido pelo do menor</p></figcaption><div class="svgbox" id="c-desig"></div></figure>
+    </section>
+    <section class="grid">
+      <figure class="card chart"><figcaption><h2>Ranking do PIB per capita no último ano</h2><p>R$ de 2023 por habitante</p></figcaption><div class="svgbox" id="c-rank"></div></figure>
+      <figure class="card chart"><figcaption><h2>Crescimento anual composto do PIB per capita real</h2><p>% ao ano, primeiro a último ano</p></figcaption><div class="svgbox" id="c-cagr"></div></figure>
+    </section>
+    <section class="grid">
+      <figure class="card chart"><figcaption><h2>Participação das regiões no PIB e na população</h2><p>% do total nacional, último ano</p></figcaption><div class="svgbox" id="c-share"></div><div class="legend"><span><i style="background:var(--s1)"></i>% do PIB</span><span><i style="background:var(--s4)"></i>% da população</span></div></figure>
+      <figure class="card chart">
+        <figcaption><h2>Compare um estado com o Brasil</h2><p>PIB per capita real, R$ de 2023</p></figcaption>
+        <div class="filters"><label>Estado<select id="uf"></select></label></div>
+        <div class="svgbox" id="c-uf"></div><div class="legend"><span><i style="background:var(--s2)"></i><span id="uf-name"></span></span><span><i style="background:var(--s1)"></i>Brasil</span></div>
+      </figure>
+    </section>
+  </main>
+  <footer class="foot wrap">
+    <p><strong>Fonte:</strong> IBGE (SIDRA): PIB por Unidade da Federação (tabela 5938), população (tabelas 6579 e 9514, Censo 2022) e IPCA (tabela 1737). <strong>Método:</strong> PIB corrente deflacionado pela média anual do IPCA, dividido pela população. <strong>Limites:</strong> a população de 2007, 2010 e 2023 foi interpolada entre os anos vizinhos (a fonte não tem esses anos), e há uma quebra de série entre 2021 e 2022, quando as estimativas foram refeitas com base no Censo. Código: <a href="https://github.com/Leocpsantos/pib-brasil-bi">github.com/Leocpsantos/pib-brasil-bi</a>.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
